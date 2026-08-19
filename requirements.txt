@@ -1,0 +1,20 @@
+<<<<<<< HEAD
+fastapi
+uvicorn[standard]
+sqlalchemy
+passlib==1.7.4
+bcrypt==4.0.1
+python-jose[cryptography]
+python-multipart
+pydantic[email]
+=======
+fastapi
+uvicorn[standard]
+sqlalchemy
+passlib==1.7.4
+bcrypt==4.0.1
+python-jose[cryptography]
+python-multipart
+pydantic[email]
+>>>>>>> 4fd733af4968dfded5931143b8c49dd665c67084
+httpx
